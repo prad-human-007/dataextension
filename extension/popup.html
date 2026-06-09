@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Maps Feed Extractor</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Maps Feed</h1>
+        <span id="count">0 children</span>
+      </header>
+
+      <div class="actions">
+        <button id="extract" type="button">Extract</button>
+        <button id="copyJson" type="button" disabled>Copy JSON</button>
+        <button id="copyCsv" type="button" disabled>Copy CSV</button>
+      </div>
+
+      <p id="status">Open a Google Maps search page, then click Extract.</p>
+      <textarea id="output" spellcheck="false" placeholder="Extracted data will appear here."></textarea>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,80 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 420px;
+  margin: 0;
+  color: #161616;
+  background: #f6f7f8;
+  font: 13px/1.4 Arial, sans-serif;
+}
+
+main {
+  padding: 14px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+#count {
+  color: #555;
+  white-space: nowrap;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+button {
+  border: 1px solid #b9c1ca;
+  border-radius: 6px;
+  padding: 7px 10px;
+  color: #111;
+  background: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  color: #888;
+  cursor: not-allowed;
+  background: #eceff2;
+}
+
+#extract {
+  color: #fff;
+  border-color: #185abc;
+  background: #1a73e8;
+}
+
+#status {
+  min-height: 20px;
+  margin: 0 0 10px;
+  color: #444;
+}
+
+textarea {
+  width: 100%;
+  height: 360px;
+  resize: vertical;
+  border: 1px solid #c8cdd2;
+  border-radius: 6px;
+  padding: 10px;
+  color: #111;
+  background: #fff;
+  font: 12px/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}

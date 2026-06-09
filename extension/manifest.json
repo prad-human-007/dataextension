@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Maps Feed Child Extractor",
+  "version": "1.0.0",
+  "description": "Extracts text and links from every direct child of a Google Maps results feed.",
+  "permissions": ["activeTab", "scripting", "clipboardWrite"],
+  "host_permissions": ["https://www.google.com/maps/*"],
+  "action": {
+    "default_title": "Extract Maps Feed",
+    "default_popup": "popup.html"
+  }
+}
